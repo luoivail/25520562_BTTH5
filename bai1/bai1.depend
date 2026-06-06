@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1780734272 source:d:\codingprogram\thuchanhlab5\bai1\nhanvien.cpp
+	"NhanVien.h"
+	<iostream>
+	<sstream>
+	<iomanip>
+
+1780734272 d:\codingprogram\thuchanhlab5\bai1\nhanvien.h
+	<string>
+
+1780734323 source:d:\codingprogram\thuchanhlab5\bai1\main.cpp
+	"NhanVien.h"
+	<iostream>
+	<vector>
+	<iomanip>
+

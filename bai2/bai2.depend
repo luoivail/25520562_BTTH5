@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1780735756 source:d:\codingprogram\thuchanhlab5\bai2\giaodich.cpp
+	"GiaoDich.h"
+	<iostream>
+	<sstream>
+	<iomanip>
+	<cctype>
+
+1780735756 d:\codingprogram\thuchanhlab5\bai2\giaodich.h
+	<string>
+	<vector>
+
